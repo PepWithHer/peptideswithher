@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peptides With Her</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blush: #f2c4ce;
+    --rose: #e8a0b0;
+    --deep-rose: #c97a8e;
+    --petal: #fdeef1;
+    --white: #ffffff;
+    --snow: #fafafa;
+    --mist: #f5f0f2;
+    --gray: #b0a8ad;
+    --charcoal: #3a3035;
+    --dark: #221c1f;
+    --accent: #d4748a;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    color: var(--charcoal);
+    background: var(--white);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 60px;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(232,160,176,0.2);
+    transition: all 0.3s ease;
+    top: 44px;
+  }
+
+  /* Logo 1B styles */
+  .nav-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    text-decoration: none;
+  }
+
+  .nav-logo .logo-peptides {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.45rem;
+    font-weight: 300;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: #111111;
+    line-height: 1;
+  }
+
+  .nav-logo .logo-floral-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 3px 0;
+  }
+
+  .nav-logo .logo-floral-line {
+    height: 0.7px;
+    width: 28px;
+    background: linear-gradient(90deg, transparent, #e8829a);
+  }
+
+  .nav-logo .logo-floral-line.r {
+    background: linear-gradient(90deg, #e8829a, transparent);
+  }
+
+  .nav-logo .logo-with-her {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.58rem;
+    font-weight: 400;
+    letter-spacing: 0.38em;
+    text-transform: uppercase;
+    color: #e8829a;
+  }
+
+  .nav-links {
+    display: flex; gap: 36px; list-style: none;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: var(--charcoal);
+    font-size: 0.78rem;
+    font-weight: 300;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--accent); }
+
+  .nav-cta {
+    background: var(--accent);
+    color: white !important;
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-weight: 400 !important;
+    transition: background 0.2s !important;
+  }
+
+  .nav-cta:hover { background: var(--deep-rose) !important; color: white !important; }
+
+  /* ── HERO ── */
+  #hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-left {
+    background: var(--petal);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 140px 80px 100px;
+    position: relative;
+  }
+
+  .hero-left::before {
+    content: '';
+    position: absolute;
+    top: -100px; left: -100px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(242,196,206,0.5) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  .hero-tag {
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+    animation: fadeUp 0.8s ease both;
+  }
+
+  .hero-h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 5vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--dark);
+    margin-bottom: 28px;
+    animation: fadeUp 0.8s 0.1s ease both;
+  }
+
+  .hero-h1 em {
+    color: var(--accent);
+    font-style: italic;
+  }
+
+  .hero-sub {
+    font-size: 0.95rem;
+    font-weight: 300;
+    line-height: 1.8;
+    color: #6a5c62;
+    max-width: 400px;
+    margin-bottom: 44px;
+    animation: fadeUp 0.8s 0.2s ease both;
+  }
+
+  .hero-btns {
+    display: flex; gap: 16px; flex-wrap: wrap;
+    animation: fadeUp 0.8s 0.3s ease both;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: white;
+    padding: 14px 36px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    box-shadow: 0 8px 24px rgba(212,116,138,0.3);
+  }
+
+  .btn-primary:hover {
+    background: var(--deep-rose);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(212,116,138,0.4);
+  }
+
+  .btn-outline {
+    border: 1.5px solid var(--rose);
+    color: var(--accent);
+    padding: 14px 36px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: all 0.3s;
+  }
+
+  .btn-outline:hover {
+    background: var(--petal);
+    border-color: var(--accent);
+  }
+
+  .hero-right {
+    background: linear-gradient(145deg, #f7dde4 0%, #ead5da 50%, #dfc5cc 100%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .hero-right::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c97a8e' fill-opacity='0.07'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .hero-visual {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    animation: fadeUp 1s 0.4s ease both;
+  }
+
+  .hero-circle {
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.35);
+    backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(255,255,255,0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 32px;
+    box-shadow: 0 20px 60px rgba(180,100,120,0.2);
+  }
+
+  .hero-icon {
+    font-size: 4rem;
+    margin-bottom: 12px;
+  }
+
+  .hero-circle-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--dark);
+    text-align: center;
+    line-height: 1.4;
+  }
+
+  .hero-circle-sub {
+    font-size: 0.75rem;
+    font-weight: 300;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--deep-rose);
+    margin-top: 6px;
+  }
+
+  .floating-badges {
+    display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+  }
+
+  .badge {
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    color: var(--charcoal);
+  }
+
+  /* ── TRUST BAR ── */
+  .trust-bar {
+    background: var(--charcoal);
+    padding: 20px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255,255,255,0.8);
+    font-size: 0.75rem;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .trust-icon { color: var(--blush); font-size: 1rem; }
+
+  /* ── SECTION COMMONS ── */
+  section { padding: 100px 60px; }
+
+  .section-tag {
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+
+  .section-h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 3.5vw, 3.5rem);
+    font-weight: 300;
+    line-height: 1.15;
+    color: var(--dark);
+    margin-bottom: 20px;
+  }
+
+  .section-h2 em { color: var(--accent); font-style: italic; }
+
+  .section-p {
+    font-size: 0.92rem;
+    font-weight: 300;
+    line-height: 1.85;
+    color: #6a5c62;
+    max-width: 540px;
+  }
+
+  /* ── ABOUT ── */
+  #about {
+    background: var(--snow);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .about-visual {
+    position: relative;
+  }
+
+  .about-card {
+    background: linear-gradient(135deg, var(--petal), #f0d8de);
+    border-radius: 24px;
+    padding: 60px 50px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-card::before {
+    content: '✦';
+    position: absolute;
+    top: 30px; right: 40px;
+    font-size: 3rem;
+    color: rgba(212,116,138,0.2);
+  }
+
+  .about-stat {
+    margin-bottom: 36px;
+  }
+
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: var(--accent);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 0.78rem;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--charcoal);
+    margin-top: 4px;
+  }
+
+  .about-values {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .value-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: var(--charcoal);
+  }
+
+  .value-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  /* ── PRODUCTS ── */
+  #products {
+    background: var(--white);
+  }
+
+  .products-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .products-header .section-p {
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .product-card {
+    background: var(--snow);
+    border: 1px solid rgba(232,160,176,0.2);
+    border-radius: 20px;
+    padding: 40px 32px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 50px rgba(212,116,138,0.15);
+    border-color: rgba(232,160,176,0.5);
+  }
+
+  .product-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--blush), var(--accent));
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .product-card:hover::before { opacity: 1; }
+
+  .product-icon {
+    width: 100%;
+    height: 160px;
+    border-radius: 14px 14px 0 0;
+    margin: -40px -32px 24px -32px;
+    width: calc(100% + 64px);
+    overflow: hidden;
+    position: relative;
+  }
+  .product-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .product-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 8px;
+  }
+
+  .product-type {
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+
+  .product-desc {
+    font-size: 0.83rem;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #6a5c62;
+    margin-bottom: 24px;
+  }
+
+  .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 20px;
+    border-top: 1px solid rgba(232,160,176,0.2);
+  }
+
+  .product-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: var(--accent);
+  }
+
+  .product-btn {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .product-btn:hover { background: var(--deep-rose); }
+
+  .research-note {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px 40px;
+    background: var(--petal);
+    border-radius: 12px;
+    border: 1px solid rgba(232,160,176,0.3);
+    font-size: 0.78rem;
+    font-weight: 300;
+    color: #6a5c62;
+    letter-spacing: 0.05em;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* ── HOW IT WORKS ── */
+  #how {
+    background: var(--mist);
+  }
+
+  .how-header { text-align: center; margin-bottom: 60px; }
+  .how-header .section-p { margin: 0 auto; text-align: center; }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .steps-grid::before {
+    content: '';
+    position: absolute;
+    top: 36px; left: calc(12.5% + 36px); right: calc(12.5% + 36px);
+    height: 1px;
+    background: linear-gradient(90deg, var(--blush), var(--rose), var(--blush));
+  }
+
+  .step-card {
+    text-align: center;
+    position: relative;
+  }
+
+  .step-num {
+    width: 72px; height: 72px;
+    border-radius: 50%;
+    background: white;
+    border: 2px solid var(--blush);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--accent);
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 4px 16px rgba(212,116,138,0.12);
+  }
+
+  .step-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 10px;
+  }
+
+  .step-desc {
+    font-size: 0.8rem;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #6a5c62;
+  }
+
+  /* ── WHY US ── */
+  #why {
+    background: var(--white);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .why-card {
+    background: var(--petal);
+    border-radius: 16px;
+    padding: 28px 24px;
+    transition: transform 0.2s;
+  }
+
+  .why-card:hover { transform: translateY(-3px); }
+
+  .why-card-icon {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+  }
+
+  .why-card-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 8px;
+  }
+
+  .why-card-desc {
+    font-size: 0.78rem;
+    font-weight: 300;
+    line-height: 1.65;
+    color: #6a5c62;
+  }
+
+  /* ── CONTACT ── */
+  #contact {
+    background: linear-gradient(135deg, var(--charcoal) 0%, #2e2228 100%);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  #contact .section-tag { color: var(--blush); }
+  #contact .section-h2 { color: white; }
+  #contact .section-p { color: rgba(255,255,255,0.6); }
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .form-group label {
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 14px 18px;
+    color: white;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 300;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .form-group input::placeholder,
+  .form-group textarea::placeholder { color: rgba(255,255,255,0.25); }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--blush);
+  }
+
+  .form-group select option { background: var(--charcoal); color: white; }
+
+  .form-group textarea { resize: none; height: 110px; }
+
+  .form-submit {
+    background: linear-gradient(135deg, var(--accent), var(--deep-rose));
+    color: white;
+    border: none;
+    padding: 16px 40px;
+    border-radius: 40px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 8px 24px rgba(212,116,138,0.3);
+    align-self: flex-start;
+  }
+
+  .form-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(212,116,138,0.45);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--dark);
+    padding: 40px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .footer-logo .logo-peptides {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 300;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: #ffffff;
+    line-height: 1;
+  }
+
+  .footer-logo .logo-floral-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 3px 0;
+  }
+
+  .footer-logo .logo-floral-line {
+    height: 0.7px;
+    width: 24px;
+    background: linear-gradient(90deg, transparent, #f2c4ce);
+  }
+
+  .footer-logo .logo-floral-line.r {
+    background: linear-gradient(90deg, #f2c4ce, transparent);
+  }
+
+  .footer-logo .logo-with-her {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.54rem;
+    font-weight: 400;
+    letter-spacing: 0.38em;
+    text-transform: uppercase;
+    color: #f2c4ce;
+  }
+
+  .footer-note {
+    font-size: 0.72rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.35);
+    letter-spacing: 0.05em;
+    text-align: center;
+  }
+
+  .footer-links {
+    display: flex; gap: 28px;
+  }
+
+  .footer-links a {
+    text-decoration: none;
+    font-size: 0.72rem;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--blush); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    #hero { grid-template-columns: 1fr; }
+    .hero-right { min-height: 400px; }
+    .hero-left { padding: 120px 32px 60px; }
+    section { padding: 70px 24px; }
+    #about, #why, #contact { grid-template-columns: 1fr; gap: 48px; }
+    .products-grid { grid-template-columns: 1fr; }
+    .steps-grid { grid-template-columns: 1fr 1fr; }
+    .steps-grid::before { display: none; }
+    .why-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    footer { flex-direction: column; text-align: center; }
+    .trust-bar { padding: 16px 24px; gap: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<!-- AGE VERIFICATION POPUP -->
+<div id="age-gate" style="position:fixed; inset:0; background:rgba(34,28,31,0.92); z-index:9999; display:flex; align-items:center; justify-content:center; padding:24px; backdrop-filter:blur(8px);">
+  <div style="background:white; border-radius:24px; padding:52px 44px; max-width:460px; width:100%; text-align:center; box-shadow:0 32px 80px rgba(0,0,0,0.3);">
+    <svg width="36" height="36" viewBox="0 0 22 22" fill="none" style="margin:0 auto 12px; display:block;">
+      <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9"/>
+      <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9" transform="rotate(60 11 11)"/>
+      <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9" transform="rotate(120 11 11)"/>
+      <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(30 11 11)"/>
+      <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(90 11 11)"/>
+      <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(150 11 11)"/>
+      <circle cx="11" cy="11" r="3" fill="white"/>
+      <circle cx="11" cy="11" r="2" fill="#e8829a"/>
+    </svg>
+    <p style="font-family:'Cormorant Garamond',serif; font-size:1rem; font-weight:400; letter-spacing:0.18em; text-transform:uppercase; color:#e8829a; margin-bottom:16px;">Peptides With Her</p>
+    <h2 style="font-family:'Cormorant Garamond',serif; font-size:2rem; font-weight:300; color:#221c1f; margin-bottom:16px; line-height:1.2;">Age Verification<br><em style="color:#e8829a;">Required</em></h2>
+    <p style="font-size:0.85rem; font-weight:300; color:#6a5c62; line-height:1.75; margin-bottom:32px;">This website contains products intended for research purposes only. You must be <strong>21 years of age or older</strong> to enter. By continuing, you confirm you meet this requirement.</p>
+    <button onclick="verifyAge(true)" style="width:100%; background:#e8829a; color:white; border:none; padding:16px; border-radius:40px; font-family:'Jost',sans-serif; font-size:0.82rem; font-weight:400; letter-spacing:0.12em; text-transform:uppercase; cursor:pointer; margin-bottom:12px; box-shadow:0 8px 24px rgba(232,130,154,0.3);">Yes, I am 21 or older — Enter</button>
+    <button onclick="verifyAge(false)" style="width:100%; background:transparent; color:#b0a8ad; border:1.5px solid rgba(176,168,173,0.3); padding:14px; border-radius:40px; font-family:'Jost',sans-serif; font-size:0.78rem; font-weight:300; letter-spacing:0.1em; text-transform:uppercase; cursor:pointer;">No, I am under 21 — Exit</button>
+    <p style="font-size:0.68rem; font-weight:300; color:#c0b0b8; margin-top:20px; line-height:1.6;">All products are for laboratory and research use only. Not for human or animal consumption.</p>
+  </div>
+</div>
+<script>
+  function verifyAge(isAdult) {
+    if (isAdult) {
+      document.getElementById('age-gate').style.display = 'none';
+      sessionStorage.setItem('ageVerified', 'true');
+    } else {
+      window.location.href = 'https://www.google.com';
+    }
+  }
+  if (sessionStorage.getItem('ageVerified') === 'true') {
+    document.getElementById('age-gate').style.display = 'none';
+  }
+</script>
+
+<nav>
+  <div class="nav-logo">
+    <div class="logo-peptides">Peptides</div>
+    <div class="logo-floral-row">
+      <div class="logo-floral-line"></div>
+      <svg width="18" height="18" viewBox="0 0 22 22" fill="none">
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9"/>
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9" transform="rotate(60 11 11)"/>
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9" transform="rotate(120 11 11)"/>
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(30 11 11)"/>
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(90 11 11)"/>
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(150 11 11)"/>
+        <circle cx="11" cy="11" r="3" fill="white"/>
+        <circle cx="11" cy="11" r="2" fill="#e8829a"/>
+      </svg>
+      <div class="logo-floral-line r"></div>
+    </div>
+    <div class="logo-with-her">With Her</div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="index.html#calculator">Calculator</a></li>
+    <li><a href="#products" class="nav-cta">Shop Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <p class="hero-tag">Research Grade Peptides</p>
+    <h1 class="hero-h1">Renew.<br>Restore.<br><em>Rebuild.</em></h1>
+    <p class="hero-sub">Premium research peptides crafted for those who pursue science with intention. For laboratory and research use only.</p>
+    <div class="hero-btns">
+      <a href="#products" class="btn-primary">Shop Now</a>
+      <a href="#about" class="btn-outline">Our Story</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-visual">
+      <div class="hero-circle">
+        <div class="hero-icon">🌸</div>
+        <div class="hero-circle-text">Research<br>Grade Quality</div>
+        <div class="hero-circle-sub">99%+ Purity</div>
+      </div>
+      <div class="floating-badges">
+        <span class="badge">🔬 Lab Tested</span>
+        <span class="badge">✦ COA Included</span>
+        <span class="badge">📦 Discreet Shipping</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><span class="trust-icon">✦</span> Certificate of Analysis</div>
+  <div class="trust-item"><span class="trust-icon">✦</span> Research Use Only</div>
+  <div class="trust-item"><span class="trust-icon">✦</span> Fast & Discreet Shipping</div>
+  <div class="trust-item"><span class="trust-icon">✦</span> Secure Checkout</div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-visual reveal">
+    <div class="about-card">
+      <div class="about-stat">
+        <div class="stat-num">99%+</div>
+        <div class="stat-label">Purity Guaranteed</div>
+      </div>
+      <div class="about-stat">
+        <div class="stat-num">48hr</div>
+        <div class="stat-label">Processing & Dispatch</div>
+      </div>
+      <div class="about-values">
+        <div class="value-item"><span class="value-dot"></span> HPLC & Mass Spec Verified</div>
+        <div class="value-item"><span class="value-dot"></span> Lyophilized for stability</div>
+        <div class="value-item"><span class="value-dot"></span> Cold-chain shipping available</div>
+        <div class="value-item"><span class="value-dot"></span> COA provided with every order</div>
+      </div>
+    </div>
+  </div>
+  <div class="about-content reveal">
+    <p class="section-tag">Our Story</p>
+    <h2 class="section-h2">Science made <em>personal</em></h2>
+    <p class="section-p">Peptides With Her was born from a simple belief: that the world of research peptides should be accessible, transparent, and held to the highest standard of quality.</p>
+    <br>
+    <p class="section-p">We source, verify, and deliver research-grade peptides with full documentation — because your research deserves nothing less than certainty.</p>
+    <br>
+    <p class="section-p" style="font-size:0.78rem; color: var(--gray);">All products are strictly for laboratory and research use only. Not intended for human or animal consumption.</p>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" style="background: var(--white); padding: 100px 40px;">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <div style="text-align: center; margin-bottom: 56px;">
+      <p class="section-tag reveal">Featured Products</p>
+      <h2 class="section-h2 reveal">Shop Our <em>Collection</em></h2>
+      <p class="section-p reveal" style="margin: 0 auto 24px;">Research-grade quality delivered to your door.</p>
+    </div>
+
+    <!-- Contact bar -->
+    <div class="reveal" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:52px;">
+      <a href="mailto:Pepwithher@gmail.com" style="display:flex;align-items:center;gap:8px;background:var(--petal);border:1.5px solid rgba(212,116,138,0.2);color:var(--accent);padding:10px 22px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.78rem;font-weight:400;letter-spacing:0.08em;">✉ Email Us</a>
+      <a href="https://wa.me/15127312417" target="_blank" style="display:flex;align-items:center;gap:8px;background:var(--petal);border:1.5px solid rgba(212,116,138,0.2);color:var(--accent);padding:10px 22px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.78rem;font-weight:400;letter-spacing:0.08em;">💬 WhatsApp</a>
+      <a href="https://www.tiktok.com/@peptideswithher" target="_blank" style="display:flex;align-items:center;gap:8px;background:var(--petal);border:1.5px solid rgba(212,116,138,0.2);color:var(--accent);padding:10px 22px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.78rem;font-weight:400;letter-spacing:0.08em;">🎵 TikTok</a>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:28px;">
+
+      <!-- Tirzepatide - dropdown -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="Tirzepatide" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">GIP / GLP-1 Receptor Agonist</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">Tirzepatide</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">A dual GIP and GLP-1 receptor agonist studied for metabolic research.</p>
+          <label style="font-size:0.65rem;font-weight:400;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:6px;">Select Size</label>
+          <select onchange="updatePrice(this,'tirz-price',{'20mg':80,'40mg':160,'60mg':199})" style="width:100%;padding:10px 14px;border:1.5px solid rgba(212,116,138,0.25);border-radius:10px;font-family:'Jost',sans-serif;font-size:0.85rem;color:var(--dark);background:white;outline:none;margin-bottom:16px;appearance:none;background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23d4748a' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E\");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px;">
+            <option value="20mg">20mg</option>
+            <option value="40mg">40mg</option>
+            <option value="60mg">60mg</option>
+          </select>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span id="tirz-price" style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$80</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - Tirzepatide" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RETA - dropdown -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="RETA" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">GLP-1 / GIP / Glucagon Agonist</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">RETA (Retatrutide)</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">A triple hormone receptor agonist studied for metabolic and energy regulation.</p>
+          <label style="font-size:0.65rem;font-weight:400;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:6px;">Select Size</label>
+          <select onchange="updatePrice(this,'reta-price',{'10mg':119,'20mg':179,'50mg':349})" style="width:100%;padding:10px 14px;border:1.5px solid rgba(212,116,138,0.25);border-radius:10px;font-family:'Jost',sans-serif;font-size:0.85rem;color:var(--dark);background:white;outline:none;margin-bottom:16px;appearance:none;background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23d4748a' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E\");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px;">
+            <option value="10mg">10mg</option>
+            <option value="20mg">20mg</option>
+            <option value="50mg">50mg</option>
+          </select>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span id="reta-price" style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$119</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - RETA" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- NAD+ -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="NAD+" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Nicotinamide Adenine Dinucleotide · 100mg</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">NAD+</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">A vital coenzyme researched for cellular energy metabolism and DNA repair pathways.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:auto;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$45</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - NAD+" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GLOW -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="GLOW" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Skin & Regeneration · 70mg</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">GLOW</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">A regenerative peptide blend researched for skin health and cellular renewal.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$48</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - GLOW" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GHK-CU -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="GHK-CU" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Copper Peptide · 50mg</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">GHK-CU</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">A naturally occurring copper peptide researched for wound healing and collagen synthesis.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$80</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - GHK-CU" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- MOTS-C -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="MOTS-C" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Mitochondrial Peptide · 10mg</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">MOTS-C</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">A mitochondria-derived peptide researched for metabolic regulation and insulin sensitivity.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$95</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - MOTS-C" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TESSA -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="TESSA" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Thymosin Beta · 10mg</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">TESSA</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">A thymosin-based peptide researched for tissue repair, immune modulation, and recovery.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$148</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - TESSA" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5-AMINO-1 -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="5-AMINO-1" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Metabolic Support · 10mg</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">5-AMINO-1</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">Researched for its role in cellular energy pathways and metabolic health support.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$105</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - 5-AMINO-1" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- KLOW -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="KLOW" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Anti-Inflammatory · 80mg</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">KLOW</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">Researched for anti-inflammatory properties and cellular protection mechanisms.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$240</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - KLOW" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BPC-157 -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="BPC-157" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Body Protection Compound · 10mg</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">BPC-157</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">A pentadecapeptide researched for gut health, tissue repair, and injury recovery.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$72</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - BPC-157" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPV -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="KPV" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Anti-Inflammatory Tripeptide · 10mg</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">KPV</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">A tripeptide derived from alpha-MSH researched for gut inflammation and immune regulation.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$160</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - KPV" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAC Water -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="BAC Water" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Bacteriostatic Water · 30ml</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">BAC Water</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">Sterile bacteriostatic water for reconstituting lyophilized peptides in laboratory settings.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$8</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - BAC Water" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Starter Kit -->
+      <div class="reveal" style="background:white;border-radius:20px;overflow:hidden;border:1px solid rgba(232,160,176,0.15);box-shadow:0 4px 24px rgba(212,116,138,0.07);">
+        <div style="background:linear-gradient(135deg,#fdeef1,#f5d5dc);padding:36px 20px;text-align:center;">
+          <img src="vials.jpg" alt="Starter Kit" style="width:130px;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(180,100,130,0.2);">
+        </div>
+        <div style="padding:24px;">
+          <p style="font-size:0.63rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;">Syringes + Alcohol Wipes</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;color:var(--dark);margin-bottom:10px;">Starter Kit</h3>
+          <p style="font-size:0.8rem;font-weight:300;color:#6a5c62;line-height:1.7;margin-bottom:16px;">Insulin syringes and alcohol prep wipes for safe and sterile peptide reconstitution.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--dark);">$15</span>
+            <a href="mailto:Pepwithher@gmail.com?subject=Order Request - Starter Kit" style="background:var(--accent);color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.75rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <p class="reveal" style="text-align:center;font-size:0.72rem;font-weight:300;color:var(--gray);margin-top:40px;line-height:1.6;">⚠️ All products are for laboratory and research use only. Not for human or animal consumption.</p>
+  </div>
+</section>
+
+<script>
+function updatePrice(select, priceId, prices) {
+  document.getElementById(priceId).textContent = '$' + prices[select.value];
+}
+</script>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="how-header reveal">
+    <p class="section-tag">The Process</p>
+    <h2 class="section-h2">Simple. <em>Transparent.</em> Reliable.</h2>
+    <p class="section-p">From order to delivery, we keep it seamless so you can focus on your research.</p>
+  </div>
+  <div class="steps-grid">
+    <div class="step-card reveal">
+      <div class="step-num">01</div>
+      <div class="step-title">Browse & Select</div>
+      <p class="step-desc">Explore our curated catalog of research-grade peptides with full specification sheets.</p>
+    </div>
+    <div class="step-card reveal">
+      <div class="step-num">02</div>
+      <div class="step-title">Contact to Order</div>
+      <p class="step-desc">Reach out via email, WhatsApp, or TikTok. We'll confirm your order and send payment details within 24 hours.</p>
+    </div>
+    <div class="step-card reveal">
+      <div class="step-num">03</div>
+      <div class="step-title">Verified & Packed</div>
+      <p class="step-desc">Each order is quality-checked and cold-packed with your Certificate of Analysis.</p>
+    </div>
+    <div class="step-card reveal">
+      <div class="step-num">04</div>
+      <div class="step-title">Fast Delivery</div>
+      <p class="step-desc">Discreet, tracked shipping dispatched within 48 hours of order confirmation.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- CALCULATOR -->
+<section id="calculator" style="background: var(--petal); padding: 100px 60px;">
+  <div style="max-width: 860px; margin: 0 auto;">
+    <div style="text-align: center; margin-bottom: 52px;">
+      <p class="section-tag">Research Tools</p>
+      <h2 class="section-h2">Peptide <em>Calculator</em></h2>
+      <p class="section-p" style="margin: 0 auto; text-align: center;">Select your parameters below to instantly calculate your dose and syringe draw.</p>
+    </div>
+
+    <div style="background: white; border-radius: 24px; padding: 48px 40px; border: 1px solid rgba(212,116,138,0.15); box-shadow: 0 12px 48px rgba(212,116,138,0.1);">
+
+      <!-- STEP 1: PEPTIDE STRENGTH -->
+      <div style="margin-bottom: 36px;">
+        <p style="font-size: 0.7rem; font-weight: 400; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px;">Step 1</p>
+        <p style="font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 500; color: var(--dark); margin-bottom: 16px;">Peptide Vial Strength</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;" id="strength-btns">
+          <button class="calc-btn" onclick="selectBtn('strength', this, 1)">1mg</button>
+          <button class="calc-btn" onclick="selectBtn('strength', this, 5)">5mg</button>
+          <button class="calc-btn" onclick="selectBtn('strength', this, 10)">10mg</button>
+          <button class="calc-btn" onclick="selectBtn('strength', this, 15)">15mg</button>
+          <button class="calc-btn" onclick="selectBtn('strength', this, 20)">20mg</button>
+          <button class="calc-btn" onclick="selectBtn('strength', this, 60)">60mg</button>
+        </div>
+        <input id="strength-custom" type="number" placeholder="Or type a custom amount (e.g. 100mg)" oninput="handleCustomInput('strength', this.value)" style="width:100%; padding:11px 16px; border:1.5px solid rgba(212,116,138,0.25); border-radius:10px; font-family:'Jost',sans-serif; font-size:0.85rem; outline:none; color:var(--dark); margin-top:12px;">
+      </div>
+
+      <!-- STEP 2: WATER VOLUME -->
+      <div style="margin-bottom: 36px;">
+        <p style="font-size: 0.7rem; font-weight: 400; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px;">Step 2</p>
+        <p style="font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 500; color: var(--dark); margin-bottom: 16px;">Bacteriostatic Water Added</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;" id="water-btns">
+          <button class="calc-btn" onclick="selectBtn('water', this, 0.5)">0.5ml</button>
+          <button class="calc-btn" onclick="selectBtn('water', this, 1.0)">1.0ml</button>
+          <button class="calc-btn" onclick="selectBtn('water', this, 1.5)">1.5ml</button>
+          <button class="calc-btn" onclick="selectBtn('water', this, 2.0)">2.0ml</button>
+          <button class="calc-btn" onclick="selectBtn('water', this, 2.5)">2.5ml</button>
+          <button class="calc-btn" onclick="selectBtn('water', this, 3.0)">3.0ml</button>
+        </div>
+        <input id="water-custom" type="number" placeholder="Or type a custom amount (e.g. 4ml)" oninput="handleCustomInput('water', this.value)" style="width:100%; padding:11px 16px; border:1.5px solid rgba(212,116,138,0.25); border-radius:10px; font-family:'Jost',sans-serif; font-size:0.85rem; outline:none; color:var(--dark); margin-top:12px;">
+      </div>
+
+      <!-- STEP 3: DESIRED DOSE -->
+      <div style="margin-bottom: 36px;">
+        <p style="font-size: 0.7rem; font-weight: 400; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px;">Step 3</p>
+        <p style="font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 500; color: var(--dark); margin-bottom: 16px;">Desired Dose</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;" id="dose-btns">
+          <button class="calc-btn" onclick="selectBtn('dose', this, 0.1)">0.1mg</button>
+          <button class="calc-btn" onclick="selectBtn('dose', this, 0.25)">0.25mg</button>
+          <button class="calc-btn" onclick="selectBtn('dose', this, 0.5)">0.5mg</button>
+          <button class="calc-btn" onclick="selectBtn('dose', this, 1)">1mg</button>
+          <button class="calc-btn" onclick="selectBtn('dose', this, 2)">2mg</button>
+          <button class="calc-btn" onclick="selectBtn('dose', this, 2.5)">2.5mg</button>
+          <button class="calc-btn" onclick="selectBtn('dose', this, 5)">5mg</button>
+          <button class="calc-btn" onclick="selectBtn('dose', this, 7.5)">7.5mg</button>
+          <button class="calc-btn" onclick="selectBtn('dose', this, 10)">10mg</button>
+        </div>
+        <input id="dose-custom" type="number" placeholder="Or type a custom dose (e.g. 3mg)" oninput="handleCustomInput('dose', this.value)" style="width:100%; padding:11px 16px; border:1.5px solid rgba(212,116,138,0.25); border-radius:10px; font-family:'Jost',sans-serif; font-size:0.85rem; outline:none; color:var(--dark); margin-top:12px;">
+
+      <!-- RESULTS -->
+      <div id="calc-results" style="display:none; background: linear-gradient(135deg, var(--petal), #f0d8de); border-radius: 16px; padding: 32px 36px; margin-top: 8px;">
+        <p style="font-size: 0.7rem; font-weight: 400; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 24px;">Your Results</p>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; text-align: center;">
+          <div>
+            <p style="font-size: 0.65rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: #6a5c62; margin-bottom: 6px;">Concentration</p>
+            <p id="res-concentration" style="font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; color: var(--dark); line-height: 1.1;"></p>
+          </div>
+          <div style="border-left: 1px solid rgba(212,116,138,0.3); border-right: 1px solid rgba(212,116,138,0.3);">
+            <p style="font-size: 0.65rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: #6a5c62; margin-bottom: 6px;">Draw Syringe To</p>
+            <p id="res-units" style="font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; color: var(--accent); line-height: 1.1;"></p>
+          </div>
+          <div>
+            <p style="font-size: 0.65rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: #6a5c62; margin-bottom: 6px;">Doses Per Vial</p>
+            <p id="res-doses" style="font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; color: var(--dark); line-height: 1.1;"></p>
+          </div>
+        </div>
+        <p id="res-summary" style="font-size: 0.78rem; font-weight: 300; color: #6a5c62; margin-top: 20px; line-height: 1.7; text-align: center;"></p>
+      </div>
+
+      <p style="font-size: 0.7rem; font-weight: 300; color: #b0a8ad; margin-top: 24px; line-height: 1.6; text-align:center;">⚠️ For research purposes only. Always follow proper laboratory protocols.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .calc-btn {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 1.5px solid rgba(212,116,138,0.3);
+    background: white;
+    color: var(--charcoal);
+    font-family: 'Jost', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 300;
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: 0.04em;
+  }
+  .calc-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .calc-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: white;
+    box-shadow: 0 4px 12px rgba(212,116,138,0.3);
+  }
+</style>
+
+<script>
+  const calcState = { strength: null, water: null, dose: null };
+
+  function selectBtn(type, btn, value) {
+    document.querySelectorAll('#' + type + '-btns .calc-btn').forEach(function(b) { b.classList.remove('active'); });
+    btn.classList.add('active');
+    var inputEl = document.getElementById(type + '-custom');
+    if (inputEl) inputEl.value = '';
+    calcState[type] = value;
+    updateCalc();
+  }
+
+  function handleCustomInput(type, value) {
+    document.querySelectorAll('#' + type + '-btns .calc-btn').forEach(function(b) { b.classList.remove('active'); });
+    calcState[type] = parseFloat(value) || null;
+    updateCalc();
+  }
+
+  function updateCalc() {
+    var strength = calcState.strength, water = calcState.water, dose = calcState.dose;
+    if (!strength || !water || !dose) return;
+    var concMgPerMl = strength / water;
+    var concMcgPerMl = concMgPerMl * 1000;
+    var mlNeeded = dose / concMgPerMl;
+    var units100 = mlNeeded * 100;
+    var dosesPerVial = Math.floor(strength / dose);
+    document.getElementById('res-concentration').textContent = concMcgPerMl.toFixed(0) + ' mcg/ml';
+    document.getElementById('res-units').textContent = units100.toFixed(1) + ' units';
+    document.getElementById('res-doses').textContent = dosesPerVial + ' doses';
+    document.getElementById('res-summary').textContent =
+      'Add ' + water + 'ml of bacteriostatic water to your ' + strength + 'mg vial. Draw to the ' + units100.toFixed(1) + ' unit mark on a 100-unit syringe for each ' + dose + 'mg dose.';
+    document.getElementById('calc-results').style.display = 'block';
+  }
+</script>
+
+
+<!-- HOW TO ORDER -->
+<section id="order" style="background: var(--dark); padding: 100px 40px;">
+  <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+    <p style="font-size: 0.7rem; font-weight: 400; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rose); margin-bottom: 16px;">How to Order</p>
+    <h2 style="font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 300; color: white; margin-bottom: 16px; line-height: 1.2;">Ready to <em style="color: var(--rose); font-style: italic;">order?</em></h2>
+    <p style="font-size: 0.9rem; font-weight: 300; line-height: 1.8; color: rgba(255,255,255,0.6); max-width: 520px; margin: 0 auto 52px;">Click any product's Order Now button or reach out directly. We'll confirm your order and send payment instructions within 24 hours.</p>
+
+    <!-- Steps -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;margin-bottom:56px;">
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:28px 20px;">
+        <div style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:rgba(232,160,176,0.3);margin-bottom:12px;">01</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:white;margin-bottom:8px;">Browse & Select</div>
+        <p style="font-size:0.78rem;font-weight:300;color:rgba(255,255,255,0.5);line-height:1.6;">Choose your product and click Order Now on any product card above.</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:28px 20px;">
+        <div style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:rgba(232,160,176,0.3);margin-bottom:12px;">02</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:white;margin-bottom:8px;">We Confirm</div>
+        <p style="font-size:0.78rem;font-weight:300;color:rgba(255,255,255,0.5);line-height:1.6;">We'll reply within 24 hours with your total and payment details.</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:28px 20px;">
+        <div style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:rgba(232,160,176,0.3);margin-bottom:12px;">03</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:white;margin-bottom:8px;">Send Payment</div>
+        <p style="font-size:0.78rem;font-weight:300;color:rgba(255,255,255,0.5);line-height:1.6;">Pay via Zelle, Venmo, CashApp, or PayPal. We dispatch within 48 hours.</p>
+      </div>
+    </div>
+
+    <!-- Payment methods -->
+    <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:36px 32px;margin-bottom:40px;">
+      <p style="font-size:0.65rem;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:var(--rose);margin-bottom:24px;">We Accept</p>
+      <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;">
+        <div style="background:rgba(255,255,255,0.07);border-radius:12px;padding:14px 24px;color:rgba(255,255,255,0.8);font-size:0.82rem;font-weight:300;">💜 Zelle</div>
+        <div style="background:rgba(255,255,255,0.07);border-radius:12px;padding:14px 24px;color:rgba(255,255,255,0.8);font-size:0.82rem;font-weight:300;">💙 Venmo</div>
+        <div style="background:rgba(255,255,255,0.07);border-radius:12px;padding:14px 24px;color:rgba(255,255,255,0.8);font-size:0.82rem;font-weight:300;">💚 CashApp</div>
+        <div style="background:rgba(255,255,255,0.07);border-radius:12px;padding:14px 24px;color:rgba(255,255,255,0.8);font-size:0.82rem;font-weight:300;">💛 PayPal</div>
+      </div>
+    </div>
+
+    <!-- Contact buttons -->
+    <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;">
+      <a href="mailto:Pepwithher@gmail.com" style="display:flex;align-items:center;gap:10px;background:var(--accent);color:white;padding:14px 28px;border-radius:40px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.8rem;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;box-shadow:0 8px 24px rgba(212,116,138,0.3);">✉ Email Us</a>
+      <a href="https://wa.me/15127312417" target="_blank" style="display:flex;align-items:center;gap:10px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);color:white;padding:14px 28px;border-radius:40px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.8rem;font-weight:300;letter-spacing:0.1em;text-transform:uppercase;">💬 WhatsApp</a>
+      <a href="https://www.tiktok.com/@peptideswithher" target="_blank" style="display:flex;align-items:center;gap:10px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);color:white;padding:14px 28px;border-radius:40px;text-decoration:none;font-family:'Jost',sans-serif;font-size:0.8rem;font-weight:300;letter-spacing:0.1em;text-transform:uppercase;">🎵 TikTok</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <div class="logo-peptides">Peptides</div>
+    <div class="logo-floral-row">
+      <div class="logo-floral-line"></div>
+      <svg width="16" height="16" viewBox="0 0 22 22" fill="none">
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.9"/>
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.9" transform="rotate(60 11 11)"/>
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.9" transform="rotate(120 11 11)"/>
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#fdeef1" opacity="0.6" transform="rotate(30 11 11)"/>
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#fdeef1" opacity="0.6" transform="rotate(90 11 11)"/>
+        <ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#fdeef1" opacity="0.6" transform="rotate(150 11 11)"/>
+        <circle cx="11" cy="11" r="3" fill="#221c1f"/>
+        <circle cx="11" cy="11" r="2" fill="#f2c4ce"/>
+      </svg>
+      <div class="logo-floral-line r"></div>
+    </div>
+    <div class="logo-with-her">With Her</div>
+  </div>
+  <div class="footer-note">© 2025 Peptides With Her. All rights reserved.<br>For research use only. Not for human or animal consumption.</div>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  var reveals = document.querySelectorAll('.reveal');
+  if (reveals.length) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry, i) {
+        if (entry.isIntersecting) {
+          setTimeout(function() { entry.target.classList.add('visible'); }, i * 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(function(el) { observer.observe(el); });
+  }
+
+  // Nav scroll effect
+  window.addEventListener('scroll', function() {
+    var nav = document.querySelector('nav');
+    if (nav) nav.style.boxShadow = window.scrollY > 20 ? '0 4px 24px rgba(60,30,40,0.08)' : 'none';
+  });
+
+  // Product button interaction
+  
+  });
+</script>
+</body>
+</html>

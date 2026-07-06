@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Peptides With Her</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --blush:#f2c4ce;--rose:#e8a0b0;--deep-rose:#c97a8e;--petal:#fdeef1;--white:#ffffff;--snow:#fafafa;--mist:#f5f0f2;--gray:#b0a8ad;--charcoal:#3a3035;--dark:#221c1f;--accent:#d4748a; }
+  * { margin:0;padding:0;box-sizing:border-box; }
+  body { font-family:'Jost',sans-serif;color:var(--charcoal);background:var(--white); }
+  #promo-banner { background:linear-gradient(90deg,#f2c4ce,#e8a0b0,#f2c4ce);padding:12px 60px;text-align:center;position:relative;z-index:101; }
+  #promo-banner p { font-size:0.78rem;font-weight:300;letter-spacing:0.18em;text-transform:uppercase;color:#3a3035;margin:0; }
+  #promo-banner .close { position:absolute;right:20px;top:50%;transform:translateY(-50%);background:none;border:none;color:rgba(58,48,53,0.5);font-size:1rem;cursor:pointer; }
+  nav { position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:20px 60px;background:rgba(255,255,255,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(232,160,176,0.2); }
+  .nav-logo { display:flex;flex-direction:column;align-items:center;text-decoration:none; }
+  .nav-logo .logo-peptides { font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:300;letter-spacing:0.26em;text-transform:uppercase;color:#111;line-height:1; }
+  .nav-logo .logo-floral-row { display:flex;align-items:center;gap:8px;margin:3px 0; }
+  .nav-logo .logo-floral-line { height:0.7px;width:28px;background:linear-gradient(90deg,transparent,#e8829a); }
+  .nav-logo .logo-floral-line.r { background:linear-gradient(90deg,#e8829a,transparent); }
+  .nav-logo .logo-with-her { font-family:'Cormorant Garamond',serif;font-size:0.58rem;font-weight:400;letter-spacing:0.38em;text-transform:uppercase;color:#e8829a; }
+  .nav-links { display:flex;gap:36px;list-style:none; }
+  .nav-links a { text-decoration:none;color:var(--charcoal);font-size:0.78rem;font-weight:300;letter-spacing:0.12em;text-transform:uppercase;transition:color 0.2s; }
+  .nav-links a:hover,.nav-links a.active { color:var(--accent); }
+  .nav-cta { background:var(--accent)!important;color:white!important;padding:10px 24px;border-radius:30px; }
+
+  .page-header { background:linear-gradient(135deg,var(--petal),#f0d8de);padding:100px 60px 80px;text-align:center; }
+  .page-tag { font-size:0.7rem;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin-bottom:16px; }
+  .page-h1 { font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,4vw,4rem);font-weight:300;color:var(--dark);margin-bottom:20px; }
+  .page-h1 em { color:var(--accent);font-style:italic; }
+  .page-sub { font-size:0.92rem;font-weight:300;color:#6a5c62;line-height:1.85;max-width:560px;margin:0 auto; }
+
+  .about-section { padding:90px 60px;max-width:1100px;margin:0 auto; }
+  .two-col { display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;margin-bottom:90px; }
+  .about-card { background:linear-gradient(135deg,var(--petal),#f0d8de);border-radius:24px;padding:52px 44px;position:relative;overflow:hidden; }
+  .about-card::before { content:'✦';position:absolute;top:24px;right:36px;font-size:3rem;color:rgba(212,116,138,0.15); }
+  .stat-block { margin-bottom:32px; }
+  .stat-num { font-family:'Cormorant Garamond',serif;font-size:3.5rem;font-weight:300;color:var(--accent);line-height:1; }
+  .stat-label { font-size:0.75rem;font-weight:300;letter-spacing:0.1em;text-transform:uppercase;color:var(--charcoal);margin-top:4px; }
+  .section-tag { font-size:0.7rem;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin-bottom:16px; }
+  .section-h2 { font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3vw,3rem);font-weight:300;color:var(--dark);margin-bottom:20px;line-height:1.15; }
+  .section-h2 em { color:var(--accent);font-style:italic; }
+  .section-p { font-size:0.9rem;font-weight:300;line-height:1.85;color:#6a5c62;margin-bottom:16px; }
+  .values-grid { display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px; }
+  .value-card { background:var(--petal);border-radius:16px;padding:28px 24px; }
+  .value-icon { font-size:1.6rem;margin-bottom:12px; }
+  .value-title { font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:500;color:var(--dark);margin-bottom:8px; }
+  .value-desc { font-size:0.78rem;font-weight:300;line-height:1.65;color:#6a5c62; }
+  .mission-block { background:var(--dark);border-radius:24px;padding:60px;text-align:center;margin-bottom:90px; }
+  .mission-block .section-tag { color:var(--blush); }
+  .mission-block .section-h2 { color:white; }
+  .mission-block .section-p { color:rgba(255,255,255,0.65);max-width:600px;margin:0 auto 16px; }
+
+  footer { background:var(--dark);padding:40px 60px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px; }
+  .footer-logo { display:flex;flex-direction:column;align-items:center; }
+  .footer-logo .logo-peptides { font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:300;letter-spacing:0.26em;text-transform:uppercase;color:white;line-height:1; }
+  .footer-logo .logo-floral-row { display:flex;align-items:center;gap:8px;margin:3px 0; }
+  .footer-logo .logo-floral-line { height:0.7px;width:24px;background:linear-gradient(90deg,transparent,#f2c4ce); }
+  .footer-logo .logo-floral-line.r { background:linear-gradient(90deg,#f2c4ce,transparent); }
+  .footer-logo .logo-with-her { font-family:'Cormorant Garamond',serif;font-size:0.54rem;font-weight:400;letter-spacing:0.38em;text-transform:uppercase;color:#f2c4ce; }
+  .footer-note { font-size:0.72rem;font-weight:300;color:rgba(255,255,255,0.35);text-align:center; }
+  .footer-links { display:flex;gap:28px; }
+  .footer-links a { text-decoration:none;font-size:0.72rem;font-weight:300;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);transition:color 0.2s; }
+  .footer-links a:hover { color:var(--blush); }
+
+  @media(max-width:700px) { nav{padding:16px 24px;} .nav-links{display:none;} .page-header{padding:70px 24px 50px;} .about-section{padding:60px 24px;} .two-col{grid-template-columns:1fr;gap:40px;} .values-grid{grid-template-columns:1fr;} .mission-block{padding:40px 24px;} footer{flex-direction:column;text-align:center;} }
+</style>
+</head>
+<body>
+
+<div id="age-gate" style="position:fixed;inset:0;background:rgba(34,28,31,0.92);z-index:9999;display:flex;align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(8px);">
+  <div style="background:white;border-radius:24px;padding:52px 44px;max-width:460px;width:100%;text-align:center;">
+    <svg width="36" height="36" viewBox="0 0 22 22" fill="none" style="margin:0 auto 12px;display:block;"><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9" transform="rotate(60 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9" transform="rotate(120 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(30 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(90 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(150 11 11)"/><circle cx="11" cy="11" r="3" fill="white"/><circle cx="11" cy="11" r="2" fill="#e8829a"/></svg>
+    <p style="font-family:'Cormorant Garamond',serif;font-size:1rem;letter-spacing:0.18em;text-transform:uppercase;color:#e8829a;margin-bottom:16px;">Peptides With Her</p>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:#221c1f;margin-bottom:16px;">Age Verification<br><em style="color:#e8829a;">Required</em></h2>
+    <p style="font-size:0.85rem;font-weight:300;color:#6a5c62;line-height:1.75;margin-bottom:32px;">You must be <strong>21 years of age or older</strong> to enter.</p>
+    <button onclick="verifyAge(true)" style="width:100%;background:#e8829a;color:white;border:none;padding:16px;border-radius:40px;font-family:'Jost',sans-serif;font-size:0.82rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;margin-bottom:12px;">Yes, I am 21 or older — Enter</button>
+    <button onclick="verifyAge(false)" style="width:100%;background:transparent;color:#b0a8ad;border:1.5px solid rgba(176,168,173,0.3);padding:14px;border-radius:40px;font-family:'Jost',sans-serif;font-size:0.78rem;cursor:pointer;">No, I am under 21 — Exit</button>
+  </div>
+</div>
+<script>
+  function verifyAge(isAdult) { if(isAdult){document.getElementById('age-gate').style.display='none';sessionStorage.setItem('ageVerified','true');}else{window.location.href='https://www.google.com';} }
+  if(sessionStorage.getItem('ageVerified')==='true') document.getElementById('age-gate').style.display='none';
+</script>
+
+<div id="promo-banner"><p>✦ Welcome to Peptides With Her — Use code <strong>WELCOME10</strong> for 10% off your first order ✦</p><button class="close" onclick="document.getElementById('promo-banner').style.display='none'">✕</button></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="logo-peptides">Peptides</div>
+    <div class="logo-floral-row"><div class="logo-floral-line"></div><svg width="18" height="18" viewBox="0 0 22 22" fill="none"><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9" transform="rotate(60 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#e8829a" opacity="0.9" transform="rotate(120 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(30 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(90 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.7" transform="rotate(150 11 11)"/><circle cx="11" cy="11" r="3" fill="white"/><circle cx="11" cy="11" r="2" fill="#e8829a"/></svg><div class="logo-floral-line r"></div></div>
+    <div class="logo-with-her">With Her</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="index.html#access">Request Access</a></li>
+    <li><a href="index.html#how">How It Works</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="index.html#calculator">Calculator</a></li>
+    <li><a href="index.html#access" class="nav-cta">Request Access</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="page-tag">Our Story</p>
+  <h1 class="page-h1">Science made <em>personal</em></h1>
+  <p class="page-sub">Peptides With Her was born from a belief that research peptides should be accessible, transparent, and held to the highest standard of quality.</p>
+</div>
+
+<div class="about-section">
+  <div class="two-col">
+    <div class="about-card">
+      <div class="stat-block"><div class="stat-num">99%+</div><div class="stat-label">Purity Guaranteed</div></div>
+      <div class="stat-block"><div class="stat-num">48hr</div><div class="stat-label">Processing & Dispatch</div></div>
+      <div class="stat-block"><div class="stat-num">4</div><div class="stat-label">Research Products</div></div>
+    </div>
+    <div>
+      <p class="section-tag">Who We Are</p>
+      <h2 class="section-h2">Built for the <em>curious</em></h2>
+      <p class="section-p">Peptides With Her was created for researchers, scientists, and curious minds who demand quality and transparency in every order. We source only the best, verify everything, and ship with care.</p>
+      <p class="section-p">We were founded on a simple principle — that the world of research peptides needed a supplier that felt as thoughtful and intentional as the research itself.</p>
+    </div>
+  </div>
+
+  <div class="mission-block">
+    <p class="section-tag">Our Mission</p>
+    <h2 class="section-h2">Renew. Restore. <em>Rebuild.</em></h2>
+    <p class="section-p">We exist to make high-quality research peptides accessible to those who take their work seriously. Every product we carry is chosen with purpose — to support the science of renewal, restoration, and rebuilding at the cellular level.</p>
+  </div>
+
+  <div>
+    <p class="section-tag" style="text-align:center;margin-bottom:16px;">Our Values</p>
+    <h2 class="section-h2" style="text-align:center;margin-bottom:48px;">What we stand <em>for</em></h2>
+    <div class="values-grid">
+      <div class="value-card"><div class="value-icon">🔬</div><div class="value-title">Quality First</div><p class="value-desc">Every product is sourced from trusted manufacturers and comes with documentation available upon request.</p></div>
+      <div class="value-card"><div class="value-icon">🌸</div><div class="value-title">Transparency</div><p class="value-desc">We tell you exactly what's in every vial, where it comes from, and how to use it safely in your research.</p></div>
+      <div class="value-card"><div class="value-icon">📦</div><div class="value-title">Discreet Shipping</div><p class="value-desc">Every order ships in plain, unmarked packaging. Fast, tracked, and delivered with care.</p></div>
+      <div class="value-card"><div class="value-icon">💬</div><div class="value-title">Researcher Support</div><p class="value-desc">Questions about your order or products? Our team responds within 24 hours on business days.</p></div>
+    </div>
+  </div>
+</div>
+
+  <!-- WHY CHOOSE US -->
+  <div style="background: var(--white); padding: 80px 0;">
+    <p class="section-tag" style="text-align:center; margin-bottom:16px;">Why Choose Us</p>
+    <h2 class="section-h2" style="text-align:center; margin-bottom:20px;">Quality you can <em>trust</em></h2>
+    <p class="section-p" style="text-align:center; margin: 0 auto 16px;">We don't cut corners. Every batch is documented before it reaches your lab.</p>
+    <p class="section-p" style="text-align:center; margin: 0 auto 48px;">Peptides With Her was built on the promise that research deserves a supplier as serious as the science itself.</p>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon">📋</div>
+        <div class="value-title">Documentation Available</div>
+        <p class="value-desc">Certificate of Analysis and product documentation available upon request.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">💬</div>
+        <div class="value-title">Researcher Support</div>
+        <p class="value-desc">Dedicated support team with knowledge to assist your research questions.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">📦</div>
+        <div class="value-title">Discreet Shipping</div>
+        <p class="value-desc">Every order ships in plain, unmarked packaging. Fast, tracked, and delivered with care.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">⚡</div>
+        <div class="value-title">Fast Dispatch</div>
+        <p class="value-desc">Orders processed and dispatched within 48 hours of payment confirmation.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo">
+    <div class="logo-peptides">Peptides</div>
+    <div class="logo-floral-row"><div class="logo-floral-line"></div><svg width="16" height="16" viewBox="0 0 22 22" fill="none"><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.9"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.9" transform="rotate(60 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#f2c4ce" opacity="0.9" transform="rotate(120 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#fdeef1" opacity="0.6" transform="rotate(30 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#fdeef1" opacity="0.6" transform="rotate(90 11 11)"/><ellipse cx="11" cy="4" rx="2.2" ry="4" fill="#fdeef1" opacity="0.6" transform="rotate(150 11 11)"/><circle cx="11" cy="11" r="3" fill="#221c1f"/><circle cx="11" cy="11" r="2" fill="#f2c4ce"/></svg><div class="logo-floral-line r"></div></div>
+    <div class="logo-with-her">With Her</div>
+  </div>
+  <div class="footer-note">© 2025 Peptides With Her. All rights reserved.<br>For research use only. Not for human or animal consumption.</div>
+  <div class="footer-links"><a href="#">Privacy</a><a href="#">Terms</a><a href="index.html#contact">Contact</a></div>
+</footer>
+</body>
+</html>
